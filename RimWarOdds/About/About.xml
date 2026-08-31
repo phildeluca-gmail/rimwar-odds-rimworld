@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <packageId>phildeluca.rimwarodds</packageId>
+  <name>RimWar Odds</name>
+  <author>Phil DeLuca</author>
+  <supportedVersions>
+    <li>1.5</li>
+  </supportedVersions>
+  <description>Select pawns, click Compare strength, and the world view opens in targeting mode. Hovering a Rim War warband or settlement reads out how your selection compares to it - in words, with the numbers underneath.
+
+Rim War is a soft dependency. Without it the button never appears.</description>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <!-- Rim War is NOT a declared dependency on purpose - everything that
+         touches it goes through reflection and degrades to "no button". -->
+    <li>Torann.RimWar</li>
+  </loadAfter>
+</ModMetaData>
