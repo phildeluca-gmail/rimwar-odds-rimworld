@@ -79,7 +79,7 @@ namespace RimWarOdds.UI
                 ? $"{them.Points}"
                 : $"{them.Effective} of {them.Points}";
 
-            return $"{word}\n{verb} {theirs}  ·  your {pawnCount} vs {squad:0}";
+            return $"{word}\n{verb} {theirs}  ·  your {pawnCount} pawns of {squad:0} strength";
         }
     }
 }
