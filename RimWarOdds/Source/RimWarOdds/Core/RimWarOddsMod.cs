@@ -33,7 +33,7 @@ namespace RimWarOdds.Core
 
         public override string SettingsCategory()
         {
-            return "RimWar Odds";
+            return "Ketjak's RimWar Odds";
         }
     }
 }
