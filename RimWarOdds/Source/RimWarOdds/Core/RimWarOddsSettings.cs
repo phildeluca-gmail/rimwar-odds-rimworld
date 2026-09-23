@@ -17,7 +17,7 @@ namespace RimWarOdds.Core
         public float healthWeight = 1f;
 
         public bool countAnimals = false;
-        public bool verboseLogging = false;
+        public bool verboseLogging = true;
 
         public override void ExposeData()
         {
@@ -25,7 +25,7 @@ namespace RimWarOdds.Core
             Scribe_Values.Look(ref gearWeight, "gearWeight", 1f);
             Scribe_Values.Look(ref healthWeight, "healthWeight", 1f);
             Scribe_Values.Look(ref countAnimals, "countAnimals", false);
-            Scribe_Values.Look(ref verboseLogging, "verboseLogging", false);
+            Scribe_Values.Look(ref verboseLogging, "verboseLogging", true);
 
             // same trap DNBL hit - a saved "on" reads as off until the
             // settings window is opened unless we sync on load too
