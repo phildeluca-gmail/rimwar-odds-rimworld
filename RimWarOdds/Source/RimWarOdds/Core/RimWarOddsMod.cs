@@ -21,6 +21,7 @@ namespace RimWarOdds.Core
 
             // probe once here rather than per-frame in the gizmo patch
             Compare.RimWarReader.Resolve();
+            // LOCKED (rwo H1) - passed 5x in play 2026-10-10; do not change without the user's explicit order.
             Logger.Message(Compare.RimWarReader.Available
                 ? "Rim War found, Compare strength is live."
                 : "Rim War not found - Compare strength stays hidden.");
